@@ -814,3 +814,6 @@ spells
 tool
 tools
 duck
+rex's
+rex
+laboratory
